@@ -45,7 +45,7 @@ the contents from the footer at the bottom of every page, but it is possible
 that the PDF may lag somewhat behind the contents of the wiki.
 
 ### Model Support
-The support for the Roanoke Travel Demand Model is provided by VDOT and the
+The support for the Winchester Travel Demand Model is provided by VDOT and the
 staff of the WinFred MPO. Contact information is available through the [VDOT travel demand
 modeling website](http://www.virginiadot.org/projects/vtm/wincheter.asp). Before
 seeking support, please familiarize yourself with this User Wiki, and the
