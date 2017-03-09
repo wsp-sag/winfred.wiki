@@ -4,7 +4,7 @@ The WinFred model uses CUBE's catalog, scenario, and application managers to han
 ## Setting up Scenarios
 The scenario manager, in the image below, shows all of the scenarios that are included in the local Cube `Base/` folder. The WinFred model distribution includes two scenarios:
 
-  - `Base` A 2012 calibrated scenario representing base conditions.
+  - `Base` A 2015 calibrated scenario representing base conditions.
   - `EC_2040` A scenario with 2040 input files.
 
 ![Scenario Manager](images/scenario.png)
@@ -19,22 +19,21 @@ To create a new scenario,
   ![Scenario description dialog](images/describe_scenario.png)
   3. Another dialog will appear, inviting you to run the scenario. At this point, it is unlikely that the scenario has the proper input files, so click `Close`.
   4. Populate the model inputs directory, at `Base/{Scenario}/Input/`. Cube will create the `Base/{Scenario}` folder, but leaves it to the analyst to collect and set up the proper inputs.
-  
+
 To run the scenario, push `Run` on the scenario tab, and follow the dialogs.
 
 ### Scenario files
 
-The files that will likely be changed in scenarios are in the scenario-level
-`Input` folder. These files are as
+The files that will likely be changed in scenarios are as
 follows (with links to the relevant documentation):
 
-  - `Input/hwy.net` [Highway network](Networks)
+  - `Master_highway.net` [Highway network](Networks)
   - `Input/se.dbf` Zonal [socioeconomic data](SE_data)
   - `Input/EXTERNALTRIPS.DBF` [External trip volumes](External-CV)
   - `Input/TROUTE.LIN` [Transit line file](Transit-Networks)
 
 Creating a scenario for a basic highway project will likely only require a
-change to `hwy.net`. Changing socioeconomic futures may require adjusting both
+change to `Master_highway.net`. Changing socioeconomic futures may require adjusting both
 `se.dbf` *and* `EXTERNALTRIPS.DBF` if more travel from outside the region is
 anticipated. Again, documentation on editing these files lies in the inputs
 documentation.

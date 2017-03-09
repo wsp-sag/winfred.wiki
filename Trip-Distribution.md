@@ -11,11 +11,11 @@ The model loops over trip purposes, so the `@PURP@` variable refers to any/all p
   - `OUTPUT/se_classified_{year}{Alternative}.dbf` Socioeconomic data table with household classification.
   - `OUTPUT/@MCLS_MAT@_MCLS.MAT` Log sum matrix from mode choice model.
   - `OUTPUT/op_Hwyskim.MAT` and `OUTPUT\pk_Hwyskim.MAT` Peak and off-peak highway skims.
-  
+
 **Parameters**
 
   - [`Params/DESTCHOICE_PARAMETERS.DBF`](https://github.com/pbsag/winfred/blob/master/Params/DESTCHOICE_PARAMETERS.DBF) Destination choice model parameters.
-  
+
 **Outputs**
 
     - `OUTPUT/Dest_@PURP@.MAT` Production-attraction matrix by purpose.
@@ -39,7 +39,7 @@ applied for four trip purposes:
   -	Home-based other (HBO)
   -	Home-based shop (HBSH)  
   -	Non-home-based (NHB)
-  
+
 Due to limitations in survey data sample size the non-home-based work (NHBW) and
 non-home-based other (NHBO) were combined into one NHB trip purpose.  
 

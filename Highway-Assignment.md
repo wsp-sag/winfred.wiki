@@ -8,7 +8,7 @@ The WinFred model assigns period origin-destination patterns to the highway netw
   - `Output/WinFredBase{Year}{Alternative}.NET` Network with area types, free-flow speeds, and capacities.
   - `Output/ODAUTO_@PERIOD_NAME@.MAT` Auto origin-destination matrix by period.
   - `Output/ZONAL_AT{Year}{Alternative}.DBF` Zonal database defining area type for each zone.
-  
+
 **Parameters**
 
   - [`Params/Term_Time.dbf`](https://github.com/pbsag/winfred/blob/master/Params/Term_Time.dbf) Terminal times by area type.
@@ -21,7 +21,7 @@ The WinFred model assigns period origin-destination patterns to the highway netw
   - `Output/Hwy_eval.csv` Highway link evaluation (comparison to counts, etc.)
   - `Output/Hwy_eval_period.csv` Highway link evaluation by time of day.
   - `Output/Hwy_eval_links.csv` Highway link table with link volumes and counts.
-  
+
 > The `Hwy_eval*.csv` files are primarily used for base-year calibration
 purposes, and will not not normally be an evaluation metric.
 
@@ -58,7 +58,7 @@ Where:
   - `V` assigned traffic volume
   - `C` link capacity
   - `a`, `b` calibration parameters
-  
+
 The values of alpha and beta vary by facility type, and are shown in the table below.
 
 | Facility Type  | Alpha | Beta |

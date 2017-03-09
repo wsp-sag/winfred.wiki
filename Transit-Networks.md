@@ -1,12 +1,12 @@
 
 Transit networks in the WinFred model are stored as `.LIN` files in each scenario.
-The `Base` scenario therefore contains the 2012 transit network, and the `EC_2040`
-scenario contains the long-term transit plan network. In addition, there are two additional
-transit networks stored in [`_extra/lin_files`](https://github.com/pbsag/winfred/tree/master/_extra/lin_files):
+The `Base` scenario therefore contains the 2015 transit network, and the `EC_2040`
+scenario contains the long-term transit plan network. In addition, there is one additional
+transit network stored in [`_extra/lin_files`](https://github.com/pbsag/winfred/tree/master/_extra/lin_files):
 
-  - [`half_headway.lin`](https://github.com/pbsag/winfred/blob/master/_extra/lin_files/half_headway.lin) is the 2012 network with all headways cut in half for a sensitivity analysis.
-  - [`med_term.lin`](https://github.com/pbsag/winfred/blob/master/_extra/lin_files/med_term.lin) is the medium-term transit plan network.
-  
+  - [`half_headway.lin`](https://github.com/pbsag/winfred/blob/master/_extra/lin_files/half_headway.lin) is the 2015 network with all headways cut in half for a sensitivity analysis.
+
+
 Each transit line file is a text file where each route has the following attributes:
 
   - `NAME` The Route name or number.
@@ -15,9 +15,11 @@ Each transit line file is a text file where each route has the following attribu
   - `HEADWAY[2]` Off-Peak period headway in minutes.
   - `MODE` The mode of the service. Buses are `21`, Starline trolley is `22`, and . See the [Mode Choice](Mode-Choice) and [Transit](Transit) module guides for details.
 ```
-LINE NAME="11", ONEWAY=T, HEADWAY[1]=30, HEADWAY[2]=60, MODE=21,
-     OPERATOR=1, N=3746, -3668, 3590, 3587, -3592, 3637, 3652,
-     -3685, -3696, 3700, 3701, 5693, 3509, -3521, -3531, 3538,
+LINE NAME="Red Northbound", ONEWAY=T, HEADWAY[1]=80, HEADWAY[2]=210,
+     MODE=21, OPERATOR=1, N=2897, -2898, 2893, -2894, 2860, 2895,
+     3807, 2877, -2896, 2890, 3669, -5780, 5782, -5778, 2879, -2880,
+     2881, -2081, 2140, 3676, -3653, 3648, -3640, -3417, -3449,
+     3447, 3448, 3650, 3670
      ...
 ```  
 

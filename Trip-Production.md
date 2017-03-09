@@ -28,7 +28,6 @@ the number of workers, and the number of vehicles the household owns. The share
 of households in each category is determined by the average household size,
 average number of workers, and average number of vehicles in each zone.
 
-As a note, this model is [applied in R](R-Modules).
 
 ## Trip Production
 Once the number of households in each category is known, the WinFred model applies
@@ -38,6 +37,6 @@ category. For example, the home-based work trip rates are given below:
 |           | 0-vehicle | 1-vehicle | 2-vehicle | 3+-vehicle |
 |-----------|-----------|-----------|------------|-------|
 | 0-worker  | 0         | 0         | 0          | 0     |
-| 1-worker  | 0.4       | 0.6       | 1.114      | 1.115 |
-| 2-worker  | 0.8       | 1.1       | 2.214      | 2.214 |
-| 3+-worker | 1.5       | 1.7       | 2.3        | 3.2   |
+| 1-worker  | 0.75      | 1.25      | 1.25       | 1.25  |
+| 2-worker  | 0.98      | 1.5       | 3.1        | 3.1   |
+| 3+-worker | 1.25      | 2.1       | 3.25       | 3.5   |

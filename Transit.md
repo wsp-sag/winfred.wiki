@@ -8,9 +8,9 @@ transit fares, wait times, and walk access.
 
 **Inputs**
 
-  - `Output/WinFredBase{year}{alternative}.dbf` Base highway network output from [the network setup](Network-Setup) module, with area types and capacities.
+  - `Output/Interim{year}{alternative}.dbf` Base highway network output from [the network setup](Network-Setup) module, with area types and capacities.
   - [`Input/TROUTE.LIN`](https://github.com/pbsag/winfred/blob/master/Base/Input/TROUTE.LIN) Input transit line layer (see [the transit network page](https://github.com/pbsag/winfred/wiki/Transit-Networks) for details on editing this file).
-  
+
 **Parameters**
 
   - [`Params/transit/TRANSPD.dbf`](https://github.com/pbsag/winfred/blob/master/Params/transit/TRANSPD.dbf) Transit speed values.  
@@ -86,20 +86,14 @@ for peak and off-peak time periods based on the transit link travel time (above)
 walk access times, initial wait and transfer times, the transit fare, and mode-specific factors.
 
 The wait time for a transit service is half of the service headway, but
-with a minimum wait time of two minutes and a maximum wait time of 30 minutes.
+with a minimum wait time of two minutes and a maximum wait time of 30 minutes. Winchester Transit offers one fare system. Local bus boarding fare is $1.00 and transfers from one route to another during the same one-way trip is free.
 The transit fares as well as transfer fares are stored in
-[`Params/transit/TFARES.FAR`](https://github.com/pbsag/winfred/blob/master/Params/transit/TFARES.FAR),
-and are reproduced below.
+[`Params/transit/TFARES.FAR`](https://github.com/pbsag/winfred/blob/master/Params/transit/TFARES.FAR).
 
-| Mode             | Initial | Transfer Bus | Transfer Trolley | Transfer Premium |
-|------------------|---------|--------------|------------------|------------------|
-| Local Bus        | 1.5     | 0            | 0                | 0.5              |
-| Starline Trolley | 0       | 1.5          | 0                | 2                |
-| Premium Service  | 2       | 0            | 0                | 0                |
 
 The resulting skims are passed to the mode choice and destination choice models. The
 skim matrices contain the following measures:
-  
+
 | Number | Title   | Skim           |
 | ------ | ------- | ---------------|
 |1       | WALKTIME| Walk access time |
@@ -128,7 +122,7 @@ These same files exist for peak and off-peak periods.
   - `Output/*_TPATHBus.MAT` Bus shortest path.
   - `Output/*_TPATHPrem.MAT` Premium shortest path.
   - `Output/*_Transit.mat` Period transit trips as determined by the [mode choice](Mode-Choice) module.
-  
+
 **Outputs**
 
   - `Output/Trn_*.NET` Loaded transit network

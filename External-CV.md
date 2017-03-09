@@ -46,12 +46,12 @@ script. These trips are distributed via a gravity model, coded in
 
 | Variable                   | Coefficient       |
 |----------------------------|-------------------|
-| Households                 | 0.424             |
-| Industry                   | 0.235             |
-| Service                    | 0.158             |
-| High-traffic Retail+Office | 0.148             |
-| Retail                     | 0.208             |
-| Special Generator          | 0.225             |
+| Households                 | 0.491             |
+| Industry                   | 0.217             |
+| Service                    | 0.146             |
+| High-traffic Retail + Office| 0.137             |
+| Retail                     | 0.193             |
+| Special Generator          | 0.500             |
 
 ## Commercial Vehicles
 
@@ -72,4 +72,4 @@ script. These trips are distributed via a gravity model, coded in
 
 The CV module produces and attracts trips for trucks and commercial vehicles
 based on the CV trip rates. These trips are then distributed via a gravity
-model. 
+model.
