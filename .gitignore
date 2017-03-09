@@ -1,0 +1,7 @@
+.Rproj.user
+.Rhistory
+.RData
+*.html
+*.tex
+!rvtpo_usersguide.tex
+*.out
