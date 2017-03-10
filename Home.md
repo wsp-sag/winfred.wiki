@@ -20,6 +20,7 @@ The first section contains instructions for using the model, including:
 
   - [downloading and installing the model files](Installation)
   - [creating and running scenarios](Catalog-and-Scenario)
+  - [changing networks](Network-Manager)
   - reading and modifying input files
 
 The second section gives detail on the individual sub-modules:
@@ -29,7 +30,7 @@ The second section gives detail on the individual sub-modules:
   - [Trip Distribution](Trip-Distribution)
   - [Mode Choice](Mode-Choice)
   - [Time-of-Day](Time-of-Day)
-  - [Highway Assignment](Highway Assignment)
+  - [Highway Assignment](Highway-Assignment)
   - [Feedback Loop](Feedback)
   - [Transit paths and assignment](Transit)
 
