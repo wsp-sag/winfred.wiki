@@ -38,7 +38,7 @@ the utility utility expression for each available mode is specified as a linear
 function which incorporates a range of variable types, including time, cost,
 locational measures, and the socio-economic characteristics of the traveler.
 
-![](images/m_utility.png)
+![Model choice utility equation](images/m_utility.png)
 
 Where:
 
@@ -57,7 +57,7 @@ are stored in
 |--------|---------|---------|---------|---------|
 | K_SR   | -0.8972 | 0.0855  | -0.0354 | -1.9381 |
 | K_TRN  | -2.2470 | -2.5767 | -8.3569 | 0.0000  |
-| K_NMOT | -8.7922 | -0.3025 | -1.5180 | -25.9715 |
+| K_NMOT | -8.7922 | -0.3025 | -1.5180 | -25.9715|
 | K_PREM | 0       | 0       | 0       | 0       |
 
 The `B_1` through `B_4` parameters are asserted based on extensive experience applying mode choice models in multiple regions, and are stored in [Params/mc/MC_Coefficients](https://github.com/pbsag/winfred/blob/master/Params/mc/MC_Coefficients.csv)

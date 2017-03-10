@@ -44,14 +44,14 @@ below, which are hard-coded into the
 script. These trips are distributed via a gravity model, coded in
 [`EE_TripDistribution.s`](https://github.com/pbsag/winfred/blob/master/CUBE/EE_TripDistribution.S).
 
-| Variable                   | Coefficient       |
-|----------------------------|-------------------|
-| Households                 | 0.491             |
-| Industry                   | 0.217             |
-| Service                    | 0.146             |
+| Variable                    | Coefficient       |
+|-----------------------------|-------------------|
+| Households                  | 0.491             |
+| Industry                    | 0.217             |
+| Service                     | 0.146             |
 | High-traffic Retail + Office| 0.137             |
-| Retail                     | 0.193             |
-| Special Generator          | 0.500             |
+| Retail                      | 0.193             |
+| Special Generator           | 0.500             |
 
 ## Commercial Vehicles
 

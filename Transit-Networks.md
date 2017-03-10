@@ -1,4 +1,3 @@
-
 Transit networks in the WinFred model are stored as `.LIN` files in each scenario.
 The `Base` scenario therefore contains the 2015 transit network, and the `EC_2040`
 scenario contains the long-term transit plan network. In addition, there is one additional

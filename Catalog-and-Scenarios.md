@@ -13,10 +13,14 @@ To change scenarios, simply single-click on the scenario's name in this manager.
 
 To create a new scenario,
 
-  1. Go to the `Scenario` tab at the top of the cube application, and either add a child scenario or append/insert a sibling scenario.<br/>
+  1. Go to the `Scenario` tab at the top of the cube application, and either add a child scenario or append/insert a sibling scenario.
+
   ![Add scenario dialog](images/new_scenario.png)
+
   2. A dialog will appear inviting you to describe the scenario. Enter a description that will be useful to you and those coming after you.
+
   ![Scenario description dialog](images/describe_scenario.png)
+
   3. Another dialog will appear, inviting you to run the scenario. At this point, it is unlikely that the scenario has the proper input files, so click `Close`.
   4. Populate the model inputs directory, at `Base/{Scenario}/Input/`. Cube will create the `Base/{Scenario}` folder, but leaves it to the analyst to collect and set up the proper inputs.
 

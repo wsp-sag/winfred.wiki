@@ -1,30 +1,29 @@
-
 The WinFred model uses socioeconomic tables defined by the MPO. The starting
 variables are shown in the table below.
 
-|variable | 2015 total|definition                     |
-|:--------|----------:|:------------------------------|
-|N, Z     |           | TAZ ID                        |
-|DISTRICT |           | District                      |
-|COUNTY   |           | County TAZ is located in      |
-|ACRES    |           | Acres in TAZ                  |
-|POP      |     106316|Population (in households)     |
-|HH       |      39889|Households                     |
-|WORK     |      52973|Workers                        |
-|VEH      |      79832|Vehicles                       |
-|EMP      |      55796|Employment                     |
-|EMP_NOSG |      50255|Employment minus Special Generators|
-|SCHOOL   |      17301|K-12 Students                  |
-|IND      |      17511|Industrial employment          |
-|RET      |       5040|Retail employment              |
-|HTRET    |       4330|High traffic retail employment |
-|SER      |      20682|Service employment             |
-|OFF      |       2692|Office employment              |
-|SG_RET   |       2746|Special generator: retail      |
-|SG_AIR   |          0|Special generator: air         |
-|SG_COL   |        995|Special generator: college     |
-|SG_HOS   |       1800|Special generator: hospital    |
-|SG_NAME  |           |Name of the special generator  |
+| variable| 2015 total| definition                         |
+|:--------|----------:|:-----------------------------------|
+|N, Z     |           | TAZ ID                             |
+|DISTRICT |           | District                           |
+|COUNTY   |           | County TAZ is located in           |
+|ACRES    |           | Acres in TAZ                       |
+|POP      |     106316|Population (in households)          |
+|HH       |      39889|Households                          |
+|WORK     |      52973|Workers                             |
+|VEH      |      79832|Vehicles                            |
+|EMP      |      55796|Employment                          |
+|EMP_NOSG |      50255|Employment minus Special Generators |
+|SCHOOL   |      17301|K-12 Students                       |
+|IND      |      17511|Industrial employment               |
+|RET      |       5040|Retail employment                   |
+|HTRET    |       4330|High traffic retail employment      |
+|SER      |      20682|Service employment                  |
+|OFF      |       2692|Office employment                   |
+|SG_RET   |       2746|Special generator: retail           |
+|SG_AIR   |          0|Special generator: air              |
+|SG_COL   |        995|Special generator: college          |
+|SG_HOS   |       1800|Special generator: hospital         |
+|SG_NAME  |           |Name of the special generator       |
 
 
 Note that the `POP` variable represents "population in households." This

@@ -6,7 +6,6 @@
 ## 1 Model Use
   - [Setup and Organization](Installation)
   - [Catalog and Scenario Manager](Catalog-and-Scenarios)
-  - [R Modules](R-Modules)
   - [Building the User's Guide Document](Building-Users-Guide)
 
 ### Inputs
@@ -22,7 +21,6 @@
 
 ### Reports
   - [Performance Measures](Performance-Measures)
-  - [LOS Maps]
 
 ## 2 Model Details
   - [Network Setup](Network-Setup)

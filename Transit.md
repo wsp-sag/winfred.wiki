@@ -94,17 +94,17 @@ The transit fares as well as transfer fares are stored in
 The resulting skims are passed to the mode choice and destination choice models. The
 skim matrices contain the following measures:
 
-| Number | Title   | Skim           |
-| ------ | ------- | ---------------|
-|1       | WALKTIME| Walk access time |
-|2       | BUSTIME | Local bus travel time |
-|3       | TRTIME  | Trolley travel time |
+| Number | Title   | Skim                        |
+| ------ | ------- | ----------------------------|
+|1       | WALKTIME| Walk access time            |
+|2       | BUSTIME | Local bus travel time       |
+|3       | TRTIME  | Trolley travel time         |
 |4       | PREMTIME| Premium transit travel time |
-|5       | XFER    | Number of transfers |
-|6       | IWAIT   | Initial wait time |
-|7       | XWAIT   | Transfer wait time |
-|8       | FARE    | Transit fare |
-|9       | TOTTIME | Total time |
+|5       | XFER    | Number of transfers         |
+|6       | IWAIT   | Initial wait time           |
+|7       | XWAIT   | Transfer wait time          |
+|8       | FARE    | Transit fare                |
+|9       | TOTTIME | Total time                  |
 
 
 ## Transit Assignment

@@ -2,7 +2,7 @@
 
 A collaboration between the Virginia Department of Transportation, the Winchester Frederick County Metropolitan Planning Organization, and WSP | Parsons Brinckerhoff.
 
-[[images/winfred_splash.png]]
+![winfred_splash](images/winfred_splash.png)
 
 ## Overview
 This website is intended to serve as a user’s guide for application of the
@@ -36,7 +36,7 @@ The second section gives detail on the individual sub-modules:
 ### Model Fact
 Last update: May 2016
 Base year: 2015
-Forecast year:2040
+Forecast year: 2040
 
 
 ### Print version of this guide

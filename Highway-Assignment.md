@@ -49,7 +49,7 @@ speeds based on the previous iteration’s vehicle demand and the link capacity.
 The Bureau of Public Roads (BPR) function is used for the WinFred model. The
 formulation of this function is shown below.
 
-![](images/eq_bpr.png)
+![BPR function](images/eq_bpr.png)
 
 Where:
 

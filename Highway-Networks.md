@@ -6,14 +6,20 @@ The existing plus committed projects, as well as the 2040 long-range plan projec
 
 | Project                                            | Change in Model                                                                            |
 |----------------------------------------------------|--------------------------------------------------------------------------------------------|
-| Interstate 81 - Exit 150                           | Redraw interchange links, add Gateway Crossing                                             |
-| Interstate 581 - Valley View Interchange Phase II  | Add ramps to and from north, and build connection to the south                             |
-| Route 11/460 west of Salem                         | Change from 1 to 2 lanes                                               |
-| Route 221 - ARRA Project                           | Change from 1 to 2 lanes, reconfigured intersection with Route 688     |
-| Route 634 (HardyRoad)                              | Change from 1 to 2 lanes                                                                   |
-| 10TH STREET                                        | *Planned Improvements do not affect model capacity*                                                         |
-| Orange Avenue - Route460                           | Change from 2 to 3 lanes                                               |
-| Route 460 near Salem - widen to 3 lanes with curbs & sidewalks   | Change from type 5 to type 4                                                    |                              
+| *Existing + Commited projects*                     |                                                                                            |
+| Valley Mill Rd                                     | Realign and winden to 4 lanes                                                              |
+| Route 11 from I-81 to Route 37 ramp                | Add WB through lane                                                                        |
+| Route 277 (Fairfax Pike)                           | Winden Route 277 to 4 lanes total                                                          |
+| Route 37 Exit 310                                  | Lane configurations change                                                                 |
+| Tevis St. - Airport Rd.                            | E Tevis St. extension, 4 lanes total                                                       |
+| *2040 Long-range Plan projects*                    |                                                                                            |
+| Route 37 eastern bypass                            | Construck limited access divided highway with 4 lanes total and speed limit of 65 mph      |  
+| Stephens city bypass                               | Construck limited access divided highway with 4 lanes total and speed limit of 65 mph      |   
+| I-81 Exit 313                                      | Improve interchange to five through-lanes, two left-turn lanes, two left-merge lane        |
+| Warrior Drive                                      | Widen to 4-lane cross section                                                              |
+| Warrior Drive extension                            | Warrior Drive extension, to proposed interchange, 2 lanes total, 40 mph                    |
+| Interchange at Route 37 and Warrior Drive          | Construct interchange                                                                      |
+| Interchange at Route 37 and Route 522              | Construct interchange                                                                      |                       
 
 
 ### Network Fields
@@ -60,7 +66,7 @@ A few notes on the fields:
 
 The values of `FACTYPE` are described in the table below:
 
-| FACTYPE|Name                         |
+| FACTYPE| Name                        |
 |-------:|:----------------------------|
 |       1|Interstate/Principal Freeway |
 |       2|Minor Freeway                |
