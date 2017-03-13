@@ -1,0 +1,14 @@
+Three networks are coded in WinFred model:
+
+   - `2015A` A 2015 base year network
+   - `2040NB` A 2040 future year no build network: `2015 base` network *plus* `Existing + Committed` projects
+   - `2040B` A 2040 future year build network: `2040 no build` network *plus* `Long-range Plan` projects
+
+Network change is controled by catalo keys. To change networks, simply edit:
+   - `Year` Identifies the year of the network. This key is written to several output files.
+   - `Alternative` Identifies particular network alternatives where many input files are shared. This key is also written to output files.
+
+
+Below is an example of getting a 2040 Build network.
+
+![WinFred 2040 build network](images/2040b.png)
