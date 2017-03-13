@@ -2,7 +2,8 @@
 
 A collaboration between the Virginia Department of Transportation, the Winchester Frederick County Metropolitan Planning Organization, and WSP | Parsons Brinckerhoff.
 
-![winfred_splash](images/winfred_splash.png)
+![winfred logo](images/winfred_splash.png)
+
 
 ## Overview
 This website is intended to serve as a user’s guide for application of the
