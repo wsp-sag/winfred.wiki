@@ -11,11 +11,11 @@ The model loops over trip purposes, so the `@PURP@` variable refers to any/all p
   - `OUTPUT/se_classified_{year}{Alternative}.dbf` Socioeconomic data table with household classification.
   - `OUTPUT/@MCLS_MAT@_MCLS.MAT` Log sum matrix from mode choice model.
   - `OUTPUT/op_Hwyskim.MAT` and `OUTPUT\pk_Hwyskim.MAT` Peak and off-peak highway skims.
-  
+
 **Parameters**
 
   - [`Params/DESTCHOICE_PARAMETERS.DBF`](https://github.com/pbsag/winfred/blob/master/Params/DESTCHOICE_PARAMETERS.DBF) Destination choice model parameters.
-  
+
 **Outputs**
 
     - `OUTPUT/Dest_@PURP@.MAT` Production-attraction matrix by purpose.
@@ -39,7 +39,7 @@ applied for four trip purposes:
   -	Home-based other (HBO)
   -	Home-based shop (HBSH)  
   -	Non-home-based (NHB)
-  
+
 Due to limitations in survey data sample size the non-home-based work (NHBW) and
 non-home-based other (NHBO) were combined into one NHB trip purpose.  
 
@@ -53,7 +53,7 @@ produced in zone `i` is a function of mode choice logsums, distance between zone
 `i` and zone `j`, distance factors, and an indicator variable for intra-zonal
 production-attraction (PA) pairs. This is expressed as:
 
-![](images/d_utility.png)
+![Mode choice utility equation](images/d_utility.png)
 
 where `d` is the coefficient for distance factor. During the calibration of the
 WinFred model it was found that seven distance bin constants were needed to best
@@ -77,27 +77,31 @@ number of trip attractions to the zone.
 
 The calibrated destination choice model parameters are found in [`Params/DESTCHOICE_PARAMETERS.DBF`](https://github.com/pbsag/winfred/blob/master/Params/DESTCHOICE_PARAMETERS.DBF), and are reproduced in the table below.
 
-| Variable            | HBW       | HBO       | HBSH      | NHB      |
-|---------------------|-----------|-----------|-----------|----------|
-| HH                  | 0         | 1.16571   | 0         | 0.566414 |
-| OTH_EMP + OFF_EMP   | 0         | 0.806406  | 0         | 0.562614 |
-| OFF_EMP             | 0.458594  | 0         | 0         | 0        |
-| OTH_EMP             | 1.6827    | 0         | 0         | 0        |
-| RET_EMP             | 0.608666  | 2.25512   | 3.81377   | 5.11899  |
-| DISTCAP             | 22        | 22        | 22        | 22       |
-| MC Logsum           | 0.5769    | 0.35      | 0.8       | 0.75     |
-| Distance            | -0.4383   | -0.5788   | -0.3986   | 0.0978   |
-| Distance squared    | 0.0137    | 0.0261    | 0.0166    | -0.0032  |
-| Distance cubed      | -0.0002   | -0.0005   | -0.0004   | 0        |
-| Log distance        | 0.7066    | -0.4212   | -0.9034   | -1.5665  |
-| Intrazonal constant | -0.391821 | 0.342018  | -0.127644 | 2.00467  |
-| 0-1 mile            | -0.64     | -3.062471 | -0.827009 | -2.63    |
-| 1-2 mile            | -0.63     | -1.019556 | -0.798479 | 0        |
-| 2-3 mile            | -0.55     | -0.555743 | 0.315899  | 0.42     |
-| 3-4 mile            | -0.46     | -0.386087 | 0.103824  | 0.51     |
-| 4-5 mile            | -0.45     | -0.1666   | 0.014796  | 0.63     |
-| 5-6 mile            | -0.28     | 0.015199  | 0.273107  | 0.63     |
-| 6-7 mile            | 0.05      | 0.07388   | 0.476122  | 0.54     |
+| Variable            | HBW    | HBO    | HBSH   | NHB    |
+|---------------------|--------|--------|--------|--------|
+| HH                  |  0.0000|  1.3941|  0.0000|  0.5334|
+| OTH_EMP + OFF_EMP   |  0.0000|  1.2089|  0.0000|  0.5506|
+| OFF_EMP             |  0.6234|  0.0000|  0.0000|  0.0000|
+| OTH_EMP             |  2.1624|  0.0000|  0.0000|  0.0000|
+| RET_EMP             |  0.7426|  1.3634|  4.0957|  5.0981|
+| DISTCAP             | 22.0000| 22.0000| 22.0000| 24.0000|
+| MC Logsum           |  0.5769|  0.9000|  0.7200|  0.6300|
+| Distance            | -0.3800| -0.3560| -0.3986| -0.3190|
+| Distance squared    |  0.0157|  0.0110|  0.0165|  0.0045|
+| Distance cubed      | -0.0002| -0.0002| -0.0008| -0.0008|
+| Log distance        |  0.0000|  0.0000|  0.0000|  0.0000|
+| Intrazonal constant |  0.3943|  0.9530|  0.8619|  0.8520|
+| 0-1 mile            | -0.0250| -1.4198| -0.2025|  0.0500|
+| 1-2 mile            | -0.1580| -0.2239|  0.1551|  0.3891|
+| 2-3 mile            |  0.0670|  0.0080|  0.1719|  0.2620|
+| 3-4 mile            | -0.0540| -0.1559| -0.0837|  0.0600|
+| 4-5 mile            |  0.0724|  0.1734|  0.1537|  0.0500|
+| 5-6 mile            | -0.0340|  0.1851| -0.1015|  0.0500|
+| 6-7 mile            |  0.0000|  0.5111|  0.0000|  0.1562|
+| HOS_SG              |  3.1000|  4.9500|  0.0000|  5.3200|
+| RET_SG              |  1.8910|  3.3000|  7.8000|  7.7000|
+| COL_SG              |  6.2000|  0.0000|  0.0000|  0.0000|
+| STU_PT              |  0.0000|  1.0000|  0.0000|  0.0000|
 
 The shadow price is calculated dynamically within the model, but there is a
 template framework that the model uses at [`Params/HBW_shadowPrice.dbf`](https://github.com/pbsag/winfred/blob/master/Params/HBW_shadowPrice.dbf).

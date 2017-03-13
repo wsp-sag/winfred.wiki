@@ -4,7 +4,7 @@ The WinFred contains a nested logit choice model for trips to choose the most li
   2. The mode choice model application applies these probabilities to convert trips by purpose into trips by purpose and mode.
 
 
-![Mode choice logsum calculator application.](images/io_modechoice.png)
+![Mode choice logsum calculator application.](images/io_mclogsum.png)
 ![Mode choice model application.](images/io_modechoice.png)
 
 **Inputs**
@@ -12,7 +12,7 @@ The WinFred contains a nested logit choice model for trips to choose the most li
   - [`Input/TrnWalkPercent.dbf`](https://github.com/pbsag/winfred/blob/master/Base/Input/TrnWalkPercent.dbf) Zonal walk percent and parking cost parameters.
   - `OUTPUT/@hwySkim@` Travel time matrix. In the initial run this is the free-flow travel time. [Feedback](Feedback) runs will use congested skims.
   - `OUTPUT/Dest_@PURP@.MAT` Production-attraction matrix by purpose.
-  
+
 **Parameters**
 
   - [`Params/mc/`](https://github.com/pbsag/winfred/blob/master/Params/mc) calibrated and asserted mode choice coefficients.
@@ -38,7 +38,7 @@ the utility utility expression for each available mode is specified as a linear
 function which incorporates a range of variable types, including time, cost,
 locational measures, and the socio-economic characteristics of the traveler.
 
-![](images/m_utility.png)
+![Model choice utility equation](images/m_utility.png)
 
 Where:
 
@@ -48,16 +48,16 @@ Where:
   - `B_2`	is a set of coefficients describing travel cost, (e.g., transit fare, automobile operating cost, parking costs)
   - `B_3`	is a set of coefficients describing the specific attributes of the trip interchange (e.g.,   - Central Business District destination, park and ride lot use)
   - `B_4`	is a set of coefficients describing the influence of each socio-economic characteristic of the traveler (e.g., income group, auto ownership)
-  
+
 The `B_0` are calibrated to match total mode split targets in the region, and
 are stored in
 [Params/mc/MC_Constants.csv](https://github.com/pbsag/winfred/blob/master/Params/mc/MC_Constants.csv):
 
 | Name   | HBW     | HBO     | NHB     | HBSC    |
 |--------|---------|---------|---------|---------|
-| K_SR   | -1.1703 | 0.0164  | -0.0335 | -1.1685 |
-| K_TRN  | -0.3903 | -1.9834 | -2.4569 | 0.3261  |
-| K_NMOT | -1.2258 | -0.3212 | -1.6151 | -1.2505 |
+| K_SR   | -0.8972 | 0.0855  | -0.0354 | -1.9381 |
+| K_TRN  | -2.2470 | -2.5767 | -8.3569 | 0.0000  |
+| K_NMOT | -8.7922 | -0.3025 | -1.5180 | -25.9715|
 | K_PREM | 0       | 0       | 0       | 0       |
 
 The `B_1` through `B_4` parameters are asserted based on extensive experience applying mode choice models in multiple regions, and are stored in [Params/mc/MC_Coefficients](https://github.com/pbsag/winfred/blob/master/Params/mc/MC_Coefficients.csv)

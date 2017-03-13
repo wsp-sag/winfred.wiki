@@ -2,7 +2,7 @@
 
 A collaboration between the Virginia Department of Transportation, the Winchester Frederick County Metropolitan Planning Organization, and WSP | Parsons Brinckerhoff.
 
-[[images/winfred_splash.png]]
+![winfred_splash](images/winfred_splash.png)
 
 ## Overview
 This website is intended to serve as a user’s guide for application of the
@@ -20,6 +20,7 @@ The first section contains instructions for using the model, including:
 
   - [downloading and installing the model files](Installation)
   - [creating and running scenarios](Catalog-and-Scenario)
+  - [changing networks](Network-Manager)
   - reading and modifying input files
 
 The second section gives detail on the individual sub-modules:
@@ -29,14 +30,14 @@ The second section gives detail on the individual sub-modules:
   - [Trip Distribution](Trip-Distribution)
   - [Mode Choice](Mode-Choice)
   - [Time-of-Day](Time-of-Day)
-  - [Highway Assignment](Highway Assignment)
+  - [Highway Assignment](Highway-Assignment)
   - [Feedback Loop](Feedback)
   - [Transit paths and assignment](Transit)
 
 ### Model Fact
 Last update: May 2016
-Base year: 2012
-Forecast year:2040
+Base year: 2015
+Forecast year: 2040
 
 
 ### Print version of this guide

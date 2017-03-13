@@ -2,10 +2,10 @@ The WinFred model converts daily productions and attractions into trips from ori
 
 | Time Period | Time Range       |
 |-------------|------------------|
-| AM          | 6:00am – 9:59am  |
-| Midday (MD) | 10:00am – 2:59pm |
-| PM          | 3:00pm – 6:59pm  |
-| Night (NT)  | 7:00pm – 5:59am  |
+| AM          | 6:00am – 8:59am  |
+| Midday (MD) | 9:00am – 2:59pm  |
+| PM          | 3:00pm – 5:59pm  |
+| Night (NT)  | 6:00pm – 5:59am  |
 
 ![Time-of-Day model application.](images/io_tod.png)
 
@@ -16,7 +16,7 @@ The WinFred model converts daily productions and attractions into trips from ori
   - `Output/EE_{Year}_@PERIOD_NAME@.MAT` External-external matrix by period.
   - `Output/CV_{Year}_@PERIOD_NAME@.MAT` Commercial vehicle matrix by period.
   - `Params/TOD_FACS.DBF`
-  
+
 **Parameters**
 
   - [`Params/TOD_FACS.DBF`](https://github.com/pbsag/winfred/blob/master/Params/TOD_FACS.DBF) Time-of-day factors.
@@ -29,14 +29,14 @@ The WinFred model converts daily productions and attractions into trips from ori
 
 The time of day factors are applied by period, and simultaneously convert production-attraction flows to origin-destination flows by time of day.
 
-  
+
 | purp       | AM      | MD      | PM      | NT      | Daily |
 |------------|---------|---------|---------|---------|-------|
-| HBWPA      | 0.36428 | 0.07183 | 0.04151 | 0.02238 | 0.5   |
-| HBWAP      | 0.00446 | 0.08215 | 0.0566  | 0.35679 | 0.5   |
-| HBOPA      | 0.13377 | 0.16983 | 0.04945 | 0.14696 | 0.5   |
-| HBOAP      | 0.04231 | 0.15384 | 0.11683 | 0.18702 | 0.5   |
-| HBSchoolPA | 0.4765  | 0.00389 | 0       | 0.01961 | 0.5   |
-| HBSchoolAP | 0       | 0.23583 | 0.03749 | 0.22668 | 0.5   |
-| NHBPA      | 0.0833  | 0.24285 | 0.03133 | 0.14251 | 0.5   |
-| NHBAP      | 0.0833  | 0.24285 | 0.03133 | 0.14251 | 0.5   |
+| HBWPA      | 0.3416  | 0.075   | 0.0753  | 0.0081  | 0.5   |
+| HBWAP      | 0       | 0.0904  | 0.1016  | 0.308   | 0.5   |
+| HBOPA      | 0.0729  | 0.2185  | 0.106   | 0.1026  | 0.5   |
+| HBOAP      | 0.0188  | 0.1731  | 0.1602  | 0.1479  | 0.5   |
+| HBSchoolPA | 0.4701  | 0.0299  | 0       | 0       | 0.5   |
+| HBSchoolAP | 0       | 0.249   | 0       | 0.251   | 0.5   |
+| NHBPA      | 0.0346  | 0.2842  | 0.0425  | 0.1387  | 0.5   |
+| NHBAP      | 0.0346  | 0.2842  | 0.0425  | 0.1387  | 0.5   |

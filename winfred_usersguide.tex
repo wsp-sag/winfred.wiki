@@ -1,0 +1,95 @@
+\documentclass{book}
+
+\title{WinFred User's Guide}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\usepackage{fixltx2e} % provides \textsubscript
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+\else % if luatex or xelatex
+  \ifxetex
+    \usepackage{mathspec}
+  \else
+    \usepackage{fontspec}
+  \fi
+  \defaultfontfeatures{Ligatures=TeX,Scale=MatchLowercase}
+\fi
+% use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\usepackage{inconsolata}
+% use microtype if available
+\IfFileExists{microtype.sty}{%
+\usepackage{microtype}
+\UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\usepackage{hyperref}
+\hypersetup{unicode=true,
+            pdfborder={0 0 0},
+            breaklinks=true}
+\urlstyle{same}  % don't use monospace font for urls
+\IfFileExists{parskip.sty}{%
+\usepackage{parskip}
+}{% else
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt plus 2pt minus 1pt}
+}
+\setlength{\emergencystretch}{3em}  % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{0}
+% Redefines (sub)paragraphs to behave more like sections
+\ifx\paragraph\undefined\else
+\let\oldparagraph\paragraph
+\renewcommand{\paragraph}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+\let\oldsubparagraph\subparagraph
+\renewcommand{\subparagraph}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+
+\usepackage{graphicx}
+\setkeys{Gin}{width=\linewidth}
+\usepackage{fullpage}
+\usepackage{longtable}
+\usepackage{booktabs}
+
+\begin{document}
+\maketitle
+\tableofcontents
+
+\chapter*{Introduction}
+\input{Home}
+
+\section{Quick Start} \input{Quick-Start}
+
+\chapter{Model Use}
+\section{Setup and Organization} \input{Installation}
+\section{Catalog and Scenario Manager}\input{Catalog-and-Scenarios}
+\section{Network Manager}\input{Network-Manager}
+\section{Building the User's Guide} \input{Building-Users-Guide}
+
+\chapter{Model Stages}
+\section{Network Setup} \input{Network-Setup}
+\section{Trip Production} \input{Trip-Production}
+\section{External and CV Trips} \input{External-CV}
+\section{Trip Distribution} \input{Trip-Distribution}
+\section{Mode Choice} \input{Mode-Choice}
+\section{Time-of-Day} \input{Time-of-Day}
+\section{Highway Assignment}\input{Highway-Assignment}
+\section{Feedback Loop} \input{Feedback}
+\section{Transit} \input{Transit}
+
+\appendix
+\chapter{Input Files}
+\section{Highway Networks}\include{Highway-Networks}
+\section{Transit Networks}\include{Transit-Networks}
+\section{Socioeconomic Data}\include{SE_data}
+
+\chapter{Output Files}
+\section{Daily Highway Network}\include{Daily-Highway-Networks}
+\section{Transit Route Loadings}\include{Transit-Route-Loadings}
+
+
+\end{document}

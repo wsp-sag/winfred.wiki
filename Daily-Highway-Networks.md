@@ -9,6 +9,10 @@ The following are the final output fields retained in the highway assignment fil
 | CAPE_MD      |  Capacity for MD Period at LOS E                               |
 | CAPE_PM      |  Capacity for PM Period at LOS E                               |
 | CAPE_NT      |  Capacity for NT Period at LOS E                               |
+| CAPD_AM      |  Capacity for AM Period at LOS D                               |
+| CAPD_MD      |  Capacity for MD Period at LOS D                               |
+| CAPD_PM      |  Capacity for PM Period at LOS D                               |
+| CAPD_NT      |  Capacity for NT Period at LOS D                               |
 | AM_VOL       |  AM assignment volume                                          |
 | MD_VOL       |  MD assignment volume                                          |
 | PM_VOL       |  PM assignment volume                                          |
@@ -57,11 +61,16 @@ The following are the final output fields retained in the highway assignment fil
 | PM_VHT       |  PM - Vehicle Hours of Travel (VHT)                            |
 | NT_VHT       |  NT - Vehicle Hours of Travel (VHT)                            |
 | TOTAL_VHT    |  Total - Vehicle Hours of Travel (VHT)                         |
-| AM_VC        |  AM - Volume to Capacity Ratio (V/C)                           |
-| MD_VC        |  MD - Volume to Capacity Ratio (V/C)                           |
-| PM_VC        |  PM - Volume to Capacity Ratio (V/C)                           |
-| NT_VC        |  NT - Volume to Capacity Ratio (V/C)                           |
-| TOTAL_VC     |  Total - Volume to Capacity Ratio (V/C)                        |
+| AM_VC_E        |  AM - Volume to LOS E Capacity Ratio (V/C)                           |
+| MD_VC_E        |  MD - Volume to LOS E Capacity Ratio (V/C)                           |
+| PM_VC_E        |  PM - Volume to LOS E Capacity Ratio (V/C)                           |
+| NT_VC_E        |  NT - Volume to LOS E Capacity Ratio (V/C)                           |
+| TOTAL_VC_E     |  Total - Volume to LOS E Capacity Ratio (V/C)                        |
+| AM_VC_D        |  AM - Volume to LOS D Capacity Ratio (V/C)                           |
+| MD_VC_D        |  MD - Volume to LOS D Capacity Ratio (V/C)                           |
+| PM_VC_D        |  PM - Volume to LOS D Capacity Ratio (V/C)                           |
+| NT_VC_D        |  NT - Volume to LOS D Capacity Ratio (V/C)                           |
+| TOTAL_VC_D     |  Total - Volume to LOS D Capacity Ratio (V/C)                        |
 | SL_DA        |  Select Link - Drive Alone Volume                              |
 | SL_SR        |  Select Link - Share Ride Volume                               |
 | SL_IEEI      |  Select Link - Internal External / External Internal Volume    |

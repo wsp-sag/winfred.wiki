@@ -6,7 +6,7 @@
 ## 1 Model Use
   - [Setup and Organization](Installation)
   - [Catalog and Scenario Manager](Catalog-and-Scenarios)
-  - [R Modules](R-Modules)
+  - [Network Manager](Network-Manager)
   - [Building the User's Guide Document](Building-Users-Guide)
 
 ### Inputs
@@ -22,7 +22,6 @@
 
 ### Reports
   - [Performance Measures](Performance-Measures)
-  - [LOS Maps]
 
 ## 2 Model Details
   - [Network Setup](Network-Setup)
@@ -31,6 +30,6 @@
   - [Trip Distribution](Trip-Distribution)
   - [Mode Choice](Mode-Choice)
   - [Time-of-Day](Time-of-Day)
-  - [Highway Assignment](Highway Assignment)
+  - [Highway Assignment](Highway-Assignment)
   - [Feedback Loop](Feedback)
   - [Transit](Transit)
