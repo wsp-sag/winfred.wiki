@@ -39,9 +39,9 @@ The fields in the network are shown in the table below.
 |`SCREENLN`  |Screenline identifier                                                     |
 |`TUNNEL`    |Y if a tunnel, N or NA if otherwise.                                      |
 |`BRIDGE`    |Y if a bridge, N or NA if otherwise.                                      |
-|`TRK_PHB`   |Y if trucks prohibited, N if otherwise.                                   |
-|`PED_PHB`   |Y if pedestrians prohibited, N if otherwise.                              |
-|`TRAFF_PHB` |Y if vehicles prohibited, N if otherwise.                                 |
+|`TRK_PHB`   |Y if through trucks allowed, N if otherwise.                                   |
+|`PED_PHB`   |Y if pedestrians allowed, N if otherwise.                              |
+|`TRAFF_PHB` |Y if vehicles allowed, N if otherwise.                                 |
 |`NETWRK_2015A`|1 if in the 2015 network, 0 if otherwise.                                      |
 |`FACTYPE_2015A`    |Facility type for 2015 base network (see below).                                      |
 |`LANES_2015A`   |Number of one-directional lanes for 2015 base network.                                   |
