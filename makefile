@@ -10,7 +10,11 @@ all: $(MASTER)
 
 $(MASTER): winfred_usersguide.tex $(TEXFILES)
 	@echo Building $@
-	@pdflatex $< >/dev/null 
+	@pdflatex $< >/dev/null
+	@pdflatex $< >/dev/null
+	@pdflatex $< >/dev/null
+	@pdflatex $< >/dev/null
+	@pdflatex $< >/dev/null
 
 $(TEXFILES): $(HOMEDIR)/%.tex: $(HOMEDIR)/%.md
 	@echo knit $@ from $<
