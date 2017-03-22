@@ -62,23 +62,23 @@ are stored in
 
 The `B_1` through `B_4` parameters are asserted based on extensive experience applying mode choice models in multiple regions, and are stored in [Params/mc/MC_Coefficients](https://github.com/pbsag/winfred/blob/master/Params/mc/MC_Coefficients.csv)
 
-| Variable Description                                                                                         | Variable  | HBW      | HBO      | NHB      | HBSC     |
-|--------------------------------------------------------------------------------------------------------------|-----------|----------|----------|----------|----------|
-| Coefficient of in-vehicle travel time                                                                        | CIVTT     | -0.025   | -0.015   | -0.02    | -0.015   |
-| Coefficient of short wait time (< 5 mins)                                                                    | CSWAIT    | -0.05625 | -0.03375 | -0.045   | -0.03375 |
-| Coefficient of long wait time (>= 5 mins)                                                                    | CLWAIT    | -0.025   | -0.015   | -0.02    | -0.015   |
-| Coefficient of transfer wait time                                                                            | CXWAIT    | -0.0625  | -0.0375  | -0.05    | -0.0375  |
-| Coefficient of travel cost (ex: auto operating cost or transit fare)                                         | CCOST     | -0.00158 | -0.00237 | -0.00253 | -0.18    |
-| Coefficient of terminal time (out of vehicle time)                                                           | CTERML    | -0.0625  | -0.0375  | -0.05    | -0.0625  |
-| coeffiecient on walk access time to transit                                                                  | CWALK     | -0.0625  | -0.0375  | -0.05    | -0.0375  |
-| Coefficient on short walk distance (set by DwalkBike)                                                        | CWALK1    | -0.0625  | -0.0375  | -0.05    | -0.0375  |
-| Coefficient on long walk distance (set by DwalkBike)                                                         | CWALK2    | -0.09375 | -0.05625 | -0.075   | -0.05625 |
-| Coefficient on short bike distance (set by DwalkBike)                                                        | CBIKE1    | -0.0625  | -0.0375  | -0.05    | -0.0375  |
-| Coefficient on long bike distance (set by DwalkBike)                                                         | CBIKE2    | -0.09375 | -0.05625 | -0.075   | -0.05625 |
-| Short and Long Walk / Bike threshold                                                                         | DWalkBIKE | 1        | 1        | 1        | 1        |
-| Mode Choice Nesting Coefficient Level1                                                                       | NC1       | 0.5      | 0.5      | 0.5      | 0.5      |
-| Mode Choice Nesting Coefficient Level2                                                                       | NC2       | 0.5      | 0.5      | 0.5      | 0.5      |
-| Boolean: CBD MC calibration constant                                                                         | CBD       | 0        | 0        | 0        | 0        |
-| Coefficient on Number of transfers                                                                           | NXFER     | 0        | 0        | 0        | 0        |
-| Auto operating cost (cents/mile)                                                                             | AUTOCOST  | 13.6     | 13.6     | 13.6     | 13.6     |
-| Share ride auto occupancy factor                                                                             | SHAREFAC  | 2        | 2        | 2        | 2        |
+| Variable Description | Variable  | HBW     | HBO     | NHB     | HBSC    |
+|----------------------|-----------|---------|---------|---------|---------|
+| Coefficient of in-vehicle travel time                                | CIVTT     | -0.025   | -0.015   | -0.02    | -0.015   |
+| Coefficient of short wait time (< 5 mins)                            | CSWAIT    | -0.05625 | -0.03375 | -0.045   | -0.03375 |
+| Coefficient of long wait time (>= 5 mins)                            | CLWAIT    | -0.025   | -0.015   | -0.02    | -0.015   |
+| Coefficient of transfer wait time                                    | CXWAIT    | -0.0625  | -0.0375  | -0.05    | -0.0375  |
+| Coefficient of travel cost (ex: auto operating cost or transit fare) | CCOST     | -0.00158 | -0.00237 | -0.00253 | -0.18    |
+| Coefficient of terminal time (out of vehicle time)                   | CTERML    | -0.0625  | -0.0375  | -0.05    | -0.0625  |
+| coeffiecient on walk access time to transit                          | CWALK     | -0.0625  | -0.0375  | -0.05    | -0.0375  |
+| Coefficient on short walk distance (set by DwalkBike)                | CWALK1    | -0.0625  | -0.0375  | -0.05    | -0.0375  |
+| Coefficient on long walk distance (set by DwalkBike)                 | CWALK2    | -0.09375 | -0.05625 | -0.075   | -0.05625 |
+| Coefficient on short bike distance (set by DwalkBike)                | CBIKE1    | -0.0625  | -0.0375  | -0.05    | -0.0375  |
+| Coefficient on long bike distance (set by DwalkBike)                 | CBIKE2    | -0.09375 | -0.05625 | -0.075   | -0.05625 |
+| Short and Long Walk / Bike threshold                                 | DWalkBIKE | 1        | 1        | 1        | 1        |
+| Mode Choice Nesting Coefficient Level1                               | NC1       | 0.5      | 0.5      | 0.5      | 0.5      |
+| Mode Choice Nesting Coefficient Level2                               | NC2       | 0.5      | 0.5      | 0.5      | 0.5      |
+| Boolean: CBD MC calibration constant                                 | CBD       | 0        | 0        | 0        | 0        |
+| Coefficient on Number of transfers                                   | NXFER     | 0        | 0        | 0        | 0        |
+| Auto operating cost (cents/mile)                                     | AUTOCOST  | 13.6     | 13.6     | 13.6     | 13.6     |
+| Share ride auto occupancy factor                                     | SHAREFAC  | 2        | 2        | 2        | 2        |

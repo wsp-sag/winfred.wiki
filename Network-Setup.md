@@ -76,8 +76,8 @@ The posted speed limit is used as the free flow speeds for the link.
 
 Link capacities are developed from Highway Capacity Manual and are adjusted by area type and facility type. Table below shows these values.
 
-| FACTYPE|FACILITY                     | LUD|LANDUSEDEN | LINKID|   CAP|  CAPD|
-|-------:|:----------------------------|---:|:----------|------:|-----:|-----:|
+|FACTYPE |FACILITY          |LUD |LANDUSEDEN  |LINKID |CAP  |CAPD |
+|:-------|:-----------------|:---|:-----------|:------|:----|:----|
 |       1|Interstate/Principal Freeway |   1|Urban      |     11|  2000|  1800|
 |       1|Interstate/Principal Freeway |   2|Suburban   |     12|  1800|  1530|
 |       1|Interstate/Principal Freeway |   3|Rural      |     13|  1800|  1530|

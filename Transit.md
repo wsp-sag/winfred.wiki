@@ -34,22 +34,22 @@ These same files exist for peak and off-peak periods.
 
 The model [sets transit speeds](https://github.com/pbsag/winfred/blob/master/CUBE/TransitSpeeds.S) as a fraction of the highway free-flow speed depending on area type and facility type, using factors in the table below, stored in  [`Params/transit/TRANSPD.dbf`](https://github.com/pbsag/winfred/blob/master/Params/transit/TRATRANSPD.dbf).
 
-| Facility                             | FACTYPE | CBD   | Urban | Exurban | Suburban | Rural |
-|--------------------------------------|---------|-------|-------|---------|----------|-------|
-| *Local bus transit speed ratios*     |         |       |       |         |          |       |
-| Limited Access                       | 1,2     | 0.6   | 0.6   | 0.6     | 0.6      | 0.6   |
-| Arterials                            | 3,4,5   | 0.5   | 0.5   | 0.46    | 0.4      | 0.6   |
-| Collectors                           | 6,7     | 0.4   | 0.4   | 0.5     | 0.5      | 0.6   |
-| Local Roads                          | 8       | 0.45  | 0.45  | 0.5     | 0.5      | 0.6   |
-| Ramps                                | 9,10    | 0.5   | 0.5   | 0.5     | 0.5      | 0.5   |
-| Centroids, Ext. links                | 11,12   | 1     | 1     | 1       | 1        | 1     |
-| *Trolley/Premium transit speed*      |         |       |       |         |          |       |
-| Limited Access                       | 1,2     | 0.861 | 0.861 | 0.861   | 0.861    | 0.861 |
-| Arterials                            | 3,4,5   | 0.734 | 0.734 | 0.692   | 0.665    | 0.861 |
-| Collectors                           | 6,7     | 0.645 | 0.694 | 0.703   | 0.703    | 0.861 |
-| Local Roads                          | 8       | 0.691 | 0.691 | 0.715   | 0.715    | 0.861 |
-| Ramps                                | 9,10    | 0.861 | 0.861 | 0.861   | 0.861    | 0.861 |
-| Centroids, Ext. links                | 11,12   | 1     | 1     | 1       | 1        | 1     |
+| Facility           | FACTYPE | CBD   | Urban | Exurban | Suburban | Rural |
+|--------------------|---------|-------|-------|---------|----------|-------|
+| *Local bus transit speed ratios*|         |       |       |         |          |       |
+| Limited Access                  | 1,2     | 0.6   | 0.6   | 0.6     | 0.6      | 0.6   |
+| Arterials                       | 3,4,5   | 0.5   | 0.5   | 0.46    | 0.4      | 0.6   |
+| Collectors                      | 6,7     | 0.4   | 0.4   | 0.5     | 0.5      | 0.6   |
+| Local Roads                     | 8       | 0.45  | 0.45  | 0.5     | 0.5      | 0.6   |
+| Ramps                           | 9,10    | 0.5   | 0.5   | 0.5     | 0.5      | 0.5   |
+| Centroids, Ext. links           | 11,12   | 1     | 1     | 1       | 1        | 1     |
+| *Trolley/Premium transit speed* |         |       |       |         |          |       |
+| Limited Access                  | 1,2     | 0.861 | 0.861 | 0.861   | 0.861    | 0.861 |
+| Arterials                       | 3,4,5   | 0.734 | 0.734 | 0.692   | 0.665    | 0.861 |
+| Collectors                      | 6,7     | 0.645 | 0.694 | 0.703   | 0.703    | 0.861 |
+| Local Roads                     | 8       | 0.691 | 0.691 | 0.715   | 0.715    | 0.861 |
+| Ramps                           | 9,10    | 0.861 | 0.861 | 0.861   | 0.861    | 0.861 |
+| Centroids, Ext. links           | 11,12   | 1     | 1     | 1       | 1        | 1     |
 
 Transit travel times are computed on a link-by-link basis in the highway
 network. Travel times for transit vehicles that operate in mixed-flow traffic

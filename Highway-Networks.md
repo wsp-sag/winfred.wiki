@@ -4,8 +4,8 @@ The WinFred highway network is a Cube `.net` file. There is one master network d
 
 The existing plus committed projects, as well as the 2040 long-range plan projects from WinFred city and VODT are listed in the table below.
 
-| Project                                            | Change in Model                                                                            |
-|----------------------------------------------------|--------------------------------------------------------------------------------------------|
+| Project                   | Change in Model                               |
+|---------------------------|-----------------------------------------------|
 | *Existing + Commited projects*                     |                                                                                            |
 | Valley Mill Rd                                     | Realign and winden to 4 lanes                                                              |
 | Route 11 from I-81 to Route 37 ramp                | Add WB through lane                                                                        |
@@ -25,35 +25,35 @@ The existing plus committed projects, as well as the 2040 long-range plan projec
 ### Network Fields
 The fields in the network are shown in the table below.
 
-|Field       |Description                                                               |
-|:---------- |:-------------------------------------------------------------------------|
-|`A`         |Starting node                                                             |
-|`B`         |Ending node                                                               |
-|`ID`        |Link ID (see note below)                                                  |
-|`LENGTH`    |Link distance in miles, as measured by CUBE                               |
-|`DIR`       |Directional key, should be `0`                                            |
-|`DISTANCE`  |Link distance in miles, if different from measured `LENGTH`               |
-|`ROUTE_NAME`|Route name                                                                |
-|`AAWDT`     |2015 VDOT count volume                                                    |
-|`TMS_ID`    |Count location ID                                                         |
-|`SCREENLN`  |Screenline identifier                                                     |
-|`TUNNEL`    |Y if a tunnel, N or NA if otherwise.                                      |
-|`BRIDGE`    |Y if a bridge, N or NA if otherwise.                                      |
-|`TRK_PHB`   |Y if through trucks allowed, N if otherwise.                                   |
-|`PED_PHB`   |Y if pedestrians allowed, N if otherwise.                              |
-|`TRAFF_PHB` |Y if vehicles allowed, N if otherwise.                                 |
-|`NETWRK_2015A`|1 if in the 2015 network, 0 if otherwise.                                      |
-|`FACTYPE_2015A`    |Facility type for 2015 base network (see below).                                      |
-|`LANES_2015A`   |Number of one-directional lanes for 2015 base network.                                   |
-|`POST_SPD_2015A`   |Posted speed limit for 2015 base network.                              |
-|`NETWRK_2040NB`|1 if in the 2040 no build network, 0 if otherwise.                                      |
-|`FACTYPE_2040NB`    |Facility type for 2040 no build network (see below).                                      |
-|`LANES_2040NB`   |Number of one-directional lanes for 2040 no build network.                                   |
-|`POST_SPD_2040NB`   |Posted speed limit for 2040 no build network.                              |
-|`NETWRK_2040B`|1 if in the 2040 build network, 0 if otherwise.                                      |
-|`FACTYPE_2040B`    |Facility type for 2040 build network (see below).                                      |
-|`LANES_2040B`   |Number of one-directional lanes for 2040 build network.                                   |
-|`POST_SPD_2040B`   |Posted speed limit for 2040 build network.                              |
+|Field              |Description                                             |
+|:------------------|:-------------------------------------------------------|
+|`A`                |Starting node                                           |
+|`B`                |Ending node                                             |
+|`ID`               |Link ID (see note below)                                |
+|`LENGTH`           |Link distance in miles, as measured by CUBE             |
+|`DIR`              |Directional key, should be `0`                          |
+|`DISTANCE`         |Link distance in miles, if different from measured `LENGTH`|
+|`ROUTE_NAME`       |Route name                                              |
+|`AAWDT`            |2015 VDOT count volume                                  |
+|`TMS_ID`           |Count location ID                                       |
+|`SCREENLN`       |Screenline identifier                                     |
+|`TUNNEL`           |Y if a tunnel, N or NA if otherwise.                    |
+|`BRIDGE`           |Y if a bridge, N or NA if otherwise.                    |
+|`TRK_PHB`          |Y if through trucks allowed, N if otherwise.            |
+|`PED_PHB`          |Y if pedestrians allowed, N if otherwise.               |
+|`TRAFF_PHB`        |Y if vehicles allowed, N if otherwise.                  |
+|`NETWRK_2015A`     |1 if in the 2015 network, 0 if otherwise.               |
+|`FACTYPE_2015A`    |Facility type for 2015 base network (see below).        |
+|`LANES_2015A`      |Number of one-directional lanes for 2015 base network.  |
+|`POST_SPD_2015A`   |Posted speed limit for 2015 base network.               |
+|`NETWRK_2040NB`    |1 if in the 2040 no build network, 0 if otherwise.      |
+|`FACTYPE_2040NB`   |Facility type for 2040 no build network (see below).    |
+|`LANES_2040NB`     |Number of one-directional lanes for 2040 no build network.|
+|`POST_SPD_2040NB`  |Posted speed limit for 2040 no build network.           |
+|`NETWRK_2040B`     |1 if in the 2040 build network, 0 if otherwise.         |
+|`FACTYPE_2040B`    |Facility type for 2040 build network (see below).       |
+|`LANES_2040B`      |Number of one-directional lanes for 2040 build network. |
+|`POST_SPD_2040B`   |Posted speed limit for 2040 build network.              |
 
 
 A few notes on the fields:
