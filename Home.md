@@ -36,7 +36,7 @@ The second section gives detail on the individual sub-modules:
   - [Transit paths and assignment](Transit)
 
 ### Model Fact
-Last update: May 2016
+Last update: 2012
 Base year: 2015
 Forecast year: 2040
 

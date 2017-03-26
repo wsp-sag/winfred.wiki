@@ -26,12 +26,9 @@ In this section you will open the model catalog and run a base scenario.
   ![Landing folder](images/landing_dir.png)
 
   2. Cube will probably warn you that your application path (`model` directory)
-  has changed. Press `Yes` to update your paths, and then dismiss the warning
-  about tokens that will not be changed.
+  has changed. Press `Yes` to update your paths.
 
   ![Change paths](images/change_paths.png)
-
-  ![Change tokens](images/change_tokens.png)
 
 
   3. You will see the WinFred model open to the base scenario. To run the
@@ -81,7 +78,3 @@ There are three ways to view the input and output files from the model.
   - Using the Application Manager
   - From the `Data` tab of the Cube catalog
   - Directly within Windows Explorer
-
-Which method you use will depend on your individual preferences and the context you are working in. A full discussion is beyond the scope of this wiki, but a video showing the three basic methods is linked below (video on YouTube).
-
-[![Youtube screen](images/youtube_screen.png)](https://youtu.be/Npw-jf19wak)
