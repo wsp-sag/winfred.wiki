@@ -11,4 +11,4 @@ Network change is controlled by catalogkeys. To change networks, simply edit:
 
 Below is an example of getting a 2040 Build network.
 
-![WinFred 2040 build network](images/2040b.png)
+![WinFred 2040 build network](winfred.wiki/images/2040b.png)
