@@ -41,14 +41,14 @@ take care when adjusting these values. The following fields should not be
 modified: `N`, `Z`, `COUNTY`, `ACRES`.
 
 The other fields in this table are codependent; if an analyst increases the
-population she also must increase the number of households, workers, and
+population he/she also must increase the number of households, workers, and
 vehicles. Otherwise, the analyst will be adding people who are non-working and
 auto-insufficient, which may not have been the intent of the scenario. Scenarios
 where the auto sufficiency changes are possible by altering the ratio of
 households and people to vehicles.
 
 *Zones that have zero population must also have zero households, workers, and
-*vehicles. Otherwise the model may crash with divide by zero errors.*
+vehicles. Otherwise the model may crash with divide by zero errors.*
 
 Similarly, the `EMP` column must represent the sum of the employment
 sub-categories, and `EMP_NOSG` the sum of the sub-categories without the `SG_*`

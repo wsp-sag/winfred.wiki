@@ -1,8 +1,8 @@
 The WinFred highway network is a Cube `.net` file. There is one master network delivered with the model that can be used to generate Base, Future Year No Build and Future Year Build scenarios.
 
-  - [`Base/Master_highway.net`](https://github.com/pbsag/winfred/blob/master/base/Master_highway.net).
+  - [`Base/Master_highway.net`](https://github.com/pbsag/winfred/blob/master/Base/Master_highway.NET).
 
-The existing plus committed projects, as well as the 2040 long-range plan projects from WinFred city and VODT are listed in the table below.
+The existing plus committed projects, as well as the 2040 long-range plan projects from WinFred city and VDOT are listed in the table below.
 
 | Project                   | Change in Model                               |
 |---------------------------|-----------------------------------------------|
@@ -83,7 +83,7 @@ The values of `FACTYPE` are described in the table below:
 ### Coding Scenarios
 The following attributes should not be changed because they are constructed by
 Cube: `A`, `B`, `LENGTH`. The `AAWDT`, `TMS_ID`, and `SCREENLN` fields are only used for model
-validation. `TUNNEL` and `BRIDGE` are purely informational, and do not affect
+validation. `BRIDGE` are purely informational, and do not affect
 any model results.
 
 Other fields in the master network may be changed as necessary to represent the

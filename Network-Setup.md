@@ -24,7 +24,6 @@ The extraction is handled as a part of the network setup and needs no user
 modification to the [script](https://github.com/pbsag/winfred/blob/master/CUBE/NBNET00A.S). Details on coding the master network are available in the [highway inputs documentation](Highway-Networks).
 
 ## Area Type
-The WinFred model classifies zones and neighboring links by area type to use in [link capacity calculations](Network-Setup#link-capacity-calculations).
 
 The VDOT policy manual provides an area type classification table mapping levels
 of employment density and population density to five area types. The types are:
@@ -69,7 +68,7 @@ The figure following gives the location of these zones.
 
 ## Free flow speeds
 
-The posted speed limit is used as the free flow speeds for the link.
+The posted speed limit is used as the free flow speed for the link.
 
 
 ## Link capacities

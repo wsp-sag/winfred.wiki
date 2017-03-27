@@ -48,7 +48,7 @@ In this section you will open the model catalog and run a base scenario.
 
   ![Final confirm](images/final_confirm.png)
 
-While the model is running, there will be a progress window that shows which step the model is currently on. The model takes approximately 20 minutes to complete.
+While the model is running, there will be a progress window that shows which step the model is currently on. The model takes approximately 5 minutes to complete.
 
 ![Run window](images/run_window.png)
 

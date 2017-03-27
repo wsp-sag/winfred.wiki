@@ -15,7 +15,7 @@ repositories may be downloaded by anyone, and any GitHub user can file issues or
 follow discussions related to the model software. Code in private repositories
 is only accessible by specific GitHub members who have been given access.
 At this point the WinFred model is stored in a private repository. To access the
-model code and files, contact *VODT*.
+model code and files, contact *VDOT*.
 
 There are two methods of retrieving the WinFred model files:
 

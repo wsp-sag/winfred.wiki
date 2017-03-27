@@ -21,7 +21,7 @@ The WinFred contains a nested logit choice model for trips to choose the most li
 
   - `OUTPUT/@PURP@_MCTRIPS.MAT` Production-attraction matrix by purpose and mode.
   - Network with area types, free-flow speeds, and capacities.
-  - `OUTPUT/@MCLS_MAT@_MCLS.MAT` Log sum matrix from mode choice model.
+  - `OUTPUT/@MCLS_MAT.MAT` Log sum matrix from mode choice model.
 
 
 The nesting structure is defined as:

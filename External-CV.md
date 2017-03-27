@@ -22,9 +22,7 @@
 ### Coding scenarios
 The total volume of external trips is determined by two numbers in the
 `EXTERNALTRIPS.DBF` input table. The `EXTTOTAL` field is the count supplied by
-VDOT, which is multiplied by the `AADT_FAC` field to get the total volume. That
-is, to adjust the total volume using an external station an analyst adjusts the
-`AADT_FAC` column.
+VDOT. The `PCT_TTRUCK` field is the truck percentage at external stations supplied by VDOT.
 
 To change the balance between EE and IEEI trips using an external station,
 adjust the ratio between these fields.
@@ -46,12 +44,13 @@ script. These trips are distributed via a gravity model, coded in
 
 | Variable                    | Coefficient       |
 |-----------------------------|-------------------|
-| Households                  | 0.491             |
+| Households                  | 0.391             |
 | Industry                    | 0.217             |
 | Service                     | 0.146             |
 | High-traffic Retail + Office| 0.137             |
 | Retail                      | 0.193             |
 | Special Generator           | 0.500             |
+| CBD Employment              | 0.500             |
 
 ## Commercial Vehicles
 

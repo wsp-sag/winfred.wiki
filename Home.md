@@ -2,7 +2,7 @@
 
 A collaboration between the Virginia Department of Transportation, the Winchester Frederick County Metropolitan Planning Organization, and WSP | Parsons Brinckerhoff.
 
-![winfred_splash](images/winfred_splash.png)
+![WinFred Model](images/winfred_splash.png)
 
 
 ## Overview
@@ -33,7 +33,7 @@ The second section gives detail on the individual sub-modules:
   - [Time-of-Day](Time-of-Day)
   - [Highway Assignment](Highway-Assignment)
   - [Feedback Loop](Feedback)
-  - [Transit paths and assignment](Transit)
+  - [Transit Paths and Assignment](Transit)
 
 ### Model Fact
 Last update: 2012
@@ -43,8 +43,7 @@ Forecast year: 2040
 
 ### Print version of this guide
 This wiki website serves as the model user's guide. Users can download a PDF of
-the contents from the footer at the bottom of every page, but it is possible
-that the PDF may lag somewhat behind the contents of the wiki.
+the contents from the footer at the bottom of every page.
 
 ### Model Support
 The support for the Winchester Travel Demand Model is provided by VDOT and the

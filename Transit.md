@@ -32,18 +32,18 @@ These same files exist for peak and off-peak periods.
 
 ### Transit speeds
 
-The model [sets transit speeds](https://github.com/pbsag/winfred/blob/master/CUBE/TransitSpeeds.S) as a fraction of the highway free-flow speed depending on area type and facility type, using factors in the table below, stored in  [`Params/transit/TRANSPD.dbf`](https://github.com/pbsag/winfred/blob/master/Params/transit/TRATRANSPD.dbf).
+The model [sets transit speeds](https://github.com/pbsag/winfred/blob/master/CUBE/TransitSpeeds.S) as a fraction of the highway free-flow speed depending on area type and facility type, using factors in the table below, stored in  [`Params/transit/TRANSPD.dbf`](https://github.com/pbsag/winfred/blob/master/Params/transit/TRANSPD.dbf).
 
 | Facility           | FACTYPE | CBD   | Urban | Exurban | Suburban | Rural |
 |--------------------|---------|-------|-------|---------|----------|-------|
-| *Local bus transit speed ratios*|         |       |       |         |          |       |
+| *Local bus transit speed ratios*|                                         |
 | Limited Access                  | 1,2     | 0.6   | 0.6   | 0.6     | 0.6      | 0.6   |
 | Arterials                       | 3,4,5   | 0.5   | 0.5   | 0.46    | 0.4      | 0.6   |
 | Collectors                      | 6,7     | 0.4   | 0.4   | 0.5     | 0.5      | 0.6   |
 | Local Roads                     | 8       | 0.45  | 0.45  | 0.5     | 0.5      | 0.6   |
 | Ramps                           | 9,10    | 0.5   | 0.5   | 0.5     | 0.5      | 0.5   |
 | Centroids, Ext. links           | 11,12   | 1     | 1     | 1       | 1        | 1     |
-| *Trolley/Premium transit speed* |         |       |       |         |          |       |
+| *Trolley/Premium transit speed* |                                         |
 | Limited Access                  | 1,2     | 0.861 | 0.861 | 0.861   | 0.861    | 0.861 |
 | Arterials                       | 3,4,5   | 0.734 | 0.734 | 0.692   | 0.665    | 0.861 |
 | Collectors                      | 6,7     | 0.645 | 0.694 | 0.703   | 0.703    | 0.861 |
@@ -55,7 +55,7 @@ Transit travel times are computed on a link-by-link basis in the highway
 network. Travel times for transit vehicles that operate in mixed-flow traffic
 are typically a function of auto travel time. The auto-transit time
 relationships used in WinFred region are categorized by facility type, area type
-and mode. Table 5 shows a lookup table used in the WinFred model for transit to
+and mode. Table above shows a lookup table used in the WinFred model for transit to
 highway speed ratios by facility type, area type and mode. These speed ratios
 were borrowed from the Olympus model in Florida. Two sets of speed ratios are
 used in the model – one set for local bus mode and the other set is for trolley

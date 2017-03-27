@@ -27,7 +27,6 @@ purposes, and will not not normally be an evaluation metric.
 
 ## Assignment Details
 
-Highway Assignment
 The algorithms used in traffic assignment attempt to replicate the process of
 choosing the best path between a given origin and destination.  For the WinFred
 model, the algorithm used for assignment is an equilibrium assignment.  This

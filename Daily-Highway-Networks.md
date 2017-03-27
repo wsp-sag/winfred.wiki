@@ -13,11 +13,11 @@ The following are the final output fields retained in the highway assignment fil
 | CAPD_MD      |  Capacity for MD Period at LOS D                          |
 | CAPD_PM      |  Capacity for PM Period at LOS D                          |
 | CAPD_NT      |  Capacity for NT Period at LOS D                          |
-| AM_VOL       |  AM assignment volume                                     |
-| MD_VOL       |  MD assignment volume                                     |
-| PM_VOL       |  PM assignment volume                                     |
-| NT_VOL       |  NT assignment volume                                     |
-| TOTAL_VOL    |  Daily  volume (AM + MD + PM + NT)                        |
+| AM_VOL       |  AM Assignment Volume                                     |
+| MD_VOL       |  MD Assignment Volume                                     |
+| PM_VOL       |  PM Assignment Volume                                     |
+| NT_VOL       |  NT Assignment Volume                                     |
+| TOTAL_VOL    |  Daily  Volume (AM + MD + PM + NT)                        |
 | AM_DA        |  AM - Drive Alone Volume                                  |
 | MD_DA        |  MD - Drive Alone Volume                                  |
 | PM_DA        |  PM - Drive Alone Volume                                  |

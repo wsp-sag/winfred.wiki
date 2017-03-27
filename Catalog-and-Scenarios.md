@@ -31,8 +31,8 @@ To run the scenario, push `Run` on the scenario tab, and follow the dialogs.
 The files that will likely be changed in scenarios are as
 follows (with links to the relevant documentation):
 
-  - `Master_highway.net` [Highway network](Networks)
-  - `Input/se.dbf` Zonal [socioeconomic data](SE_data)
+  - `Master_highway.net` [Highway network](Highway-Networks)
+  - `Input/se.dbf` Zonal [Socioeconomic data](SE_data)
   - `Input/EXTERNALTRIPS.DBF` [External trip volumes](External-CV)
   - `Input/TROUTE.LIN` [Transit line file](Transit-Networks)
 

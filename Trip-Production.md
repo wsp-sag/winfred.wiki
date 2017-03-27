@@ -5,7 +5,7 @@ applied by household category.
 ![Trip production application](images/io_tripgen.png)
 
 **Inputs**
-  - `se.dbf` Socioeconomic file for the scenario
+  - [`se.dbf`](https://github.com/pbsag/winfred/blob/master/Base/Input/se.dbf) Socioeconomic file for the scenario
 
 **Parameters**
   - [`Params/classification`](https://github.com/pbsag/winfred/tree/master/Params/classification) Disaggregation curves for socioeconomic data.
@@ -13,7 +13,7 @@ applied by household category.
 
 **Outputs**
   - `Output/se_classified_{year}{Alternative}.dbf` SE data file with household classification results.
-  - `OUTPUT/HH_PROD.DBF` A database with total trips produced by purpose in each zone.
+  - `Output/HH_PROD.DBF` A database with total trips produced by purpose in each zone.
 
 ## Household Classification
 The household classification submodule computes the number of households in each

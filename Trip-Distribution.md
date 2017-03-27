@@ -3,14 +3,14 @@ The WinFred model uses a destination choice framework for trip distribution.
 
 ![Trip distribution application.](images/io_distribution.png)
 
-The model loops over trip purposes, so the `@PURP@` variable refers to any/all purposes.
+The model loops over trip purposes.
 
 **Inputs**
 
   - `OUTPUT/HH_PROD.DBF` Household trip productions by purpose.
   - `OUTPUT/se_classified_{year}{Alternative}.dbf` Socioeconomic data table with household classification.
-  - `OUTPUT/@MCLS_MAT@_MCLS.MAT` Log sum matrix from mode choice model.
   - `OUTPUT/op_Hwyskim.MAT` and `OUTPUT\pk_Hwyskim.MAT` Peak and off-peak highway skims.
+  - `OUTPUT/@PURP@_MCLS.MAT` Log sum matrix from mode choice model.
 
 **Parameters**
 
@@ -46,6 +46,8 @@ non-home-based other (NHBO) were combined into one NHB trip purpose.
 The destination choice formulation is not used to distribute home-based K-12
 school (HBSC) trips; instead, a traditional gravity model formulation is used
 with destinations controlled to student school enrollment by TAZ.
+
+The destination choice formulation is not used to distribute home-based university (HBU) trips – all the university trips are attracted to the university TAZ.
 
 ## Model Structure
 The utility (`U_ij`) of choosing a trip attraction destination `j` for a trip
@@ -101,7 +103,6 @@ The calibrated destination choice model parameters are found in [`Params/DESTCHO
 | HOS_SG              |  3.1000|  4.9500|  0.0000|  5.3200|
 | RET_SG              |  1.8910|  3.3000|  7.8000|  7.7000|
 | COL_SG              |  6.2000|  0.0000|  0.0000|  0.0000|
-| STU_PT              |  0.0000|  1.0000|  0.0000|  0.0000|
 
 The shadow price is calculated dynamically within the model, but there is a
 template framework that the model uses at [`Params/HBW_shadowPrice.dbf`](https://github.com/pbsag/winfred/blob/master/Params/HBW_shadowPrice.dbf).
