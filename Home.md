@@ -49,6 +49,6 @@ that the PDF may lag somewhat behind the contents of the wiki.
 ### Model Support
 The support for the Winchester Travel Demand Model is provided by VDOT and the
 staff of the WinFred MPO. Contact information is available through the [VDOT travel demand
-modeling website](http://www.virginiadot.org/projects/vtm/wincheter.asp). Before
+modeling website](http://www.virginiadot.org/projects/vtm/vtm.asp). Before
 seeking support, please familiarize yourself with this User Wiki, and the
 model’s Technical Documentation.  
