@@ -14,7 +14,7 @@ Each transit line file is a text file where each route has the following attribu
   - `HEADWAY[2]` Off-Peak period headway in minutes.
   - `MODE` The mode of the service. Buses are `21`, Starline trolley is `22`, and . See the [Mode Choice](Mode-Choice) and [Transit](Transit) module guides for details.
 ```
-LINE NAME="Red Northbound", ONEWAY=T, HEADWAY[1]=80, HEADWAY[2]=210,
+LINE NAME="Northside-Westminster NB", ONEWAY=T, HEADWAY[1]=80, HEADWAY[2]=210,
      MODE=21, OPERATOR=1, N=2897, -2898, 2893, -2894, 2860, 2895,
      3807, 2877, -2896, 2890, 3669, -5780, 5782, -5778, 2879, -2880,
      2881, -2081, 2140, 3676, -3653, 3648, -3640, -3417, -3449,

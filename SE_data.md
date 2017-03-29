@@ -14,11 +14,11 @@ variables are shown in the table below.
 |EMP      |      55796|Employment                          |
 |EMP_NOSG |      50255|Employment minus Special Generators |
 |SCHOOL   |      17301|K-12 Students                       |
-|IND      |      17511|Industrial employment               |
-|RET      |       5040|Retail employment                   |
-|HTRET    |       4330|High traffic retail employment      |
-|SER      |      20682|Service employment                  |
-|OFF      |       2692|Office employment                   |
+|IND      |      14671|Industrial employment               |
+|RET      |       7097|Retail employment                   |
+|HTRET    |       6132|High traffic retail employment      |
+|SER      |      17339|Service employment                  |
+|OFF      |       4733|Office employment                   |
 |SG_RET   |       2746|Special generator: retail           |
 |SG_AIR   |          0|Special generator: air              |
 |SG_COL   |        995|Special generator: college          |

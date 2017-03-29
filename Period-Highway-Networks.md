@@ -9,8 +9,10 @@ The following are the fields in the time period specific highway assignment outp
 | CSPD_1	  | Congested Speed after EE preload                        |
 | VDT_1	    | Vehicle miles of travel for EE preloaded trips          |
 | VHT_1	    | Vehicle hours of travel for EE preloaded trips          |
-| V1_1	    | EE preloaded volumes                                    |
-| V2_1	    | Select link EE preloaded volumes                        |
+| V1_1	    | EE auto preloaded volumes                               |
+| V2_1	    | EE truck preloaded volumes                              |
+| V3_1	    | Select link EE auto preloaded volumes                   |
+| V4_1	    | Select link EE truck preloaded volumes                  |
 | VT_1	    | Preloaded EE Trip Volume (BA direction)                 |
 | V1T_1	    | EE preloaded volumes (BA direction)                     |
 | V2T_1	    | Select link EE preloaded volumes (BA direction)         |
@@ -24,10 +26,12 @@ The following are the fields in the time period specific highway assignment outp
 | V2_2	    | Share ride volume for the period                        |
 | V3_2	    | Internal External/ External Internal volume for the period|
 | V4_2	    | Commercial Vehicle volume for the period                |
-| V5_2	    | Select Link Drive Alone volume for the period           |
-| V6_2	    | Select Link Share ride volume for the period            |
-| V7_2	    | Select Link Internal External/ External Internal volume for the period|
-| V8_2	    | Select Link Commercial Vehicle volume for the period    |
+| V5_2	    | Commercial Vehicle (MUT) volume for the period          |
+| V6_2	    | Select Link Drive alone volume for the period           |
+| V7_2	    | Select Link Share ride volume for the period            |
+| V8_2	    | Select Link Internal External/ External Internal volume for the period|
+| V9_2	    | Select Link Commercial Vehicle volume for the period    |
+| V10_2	    | Select Link Commercial Vehicle (MUT) volume for the period    |
 | VT_2	    | Vehicle hours of travel for the period (BA direction)   |
 | V1T_2	    | Drive Alone volume for the period (BA direction)        |
 | V2T_2	    | Share ride volume for the period (BA direction)         |

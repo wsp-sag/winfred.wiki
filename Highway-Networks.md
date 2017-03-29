@@ -36,7 +36,7 @@ The fields in the network are shown in the table below.
 |`ROUTE_NAME`       |Route name                                              |
 |`AAWDT`            |2015 VDOT count volume                                  |
 |`TMS_ID`           |Count location ID                                       |
-|`SCREENLN`       |Screenline identifier                                     |
+|`SCREENLN`         |Screenline identifier                                     |
 |`BRIDGE`           |Y if a bridge, N or NA if otherwise.                    |
 |`TRK_PHB`          |Y if through trucks allowed, N if otherwise.            |
 |`PED_PHB`          |Y if pedestrians allowed, N if otherwise.               |

@@ -38,11 +38,16 @@ The following are the final output fields retained in the highway assignment fil
 | PM_CV        |  PM - Commercial Vehicles Volume                          |
 | NT_CV        |  NT - Commercial Vehicles Volume                          |
 | TOTAL_CV     |  Total - Commercial Vehicles Volume                       |
-| AM_EX        |  AM - External - External Volumes Volume                  |
-| MD_EX        |  MD - External - External Volumes Volume                  |
-| PM_EX        |  PM - External - External Volumes Volume                  |
-| NT_EX        |  NT - External - External Volumes Volume                  |
-| TOTAL_EX     |  Total - External - External Volumes Volume               |
+| AM_EX_AUTO   |  AM - External - External Auto Volume                     |
+| MD_EX_AUTO   |  MD - External - External Auto Volume                     |
+| PM_EX_AUTO   |  PM - External - External Auto Volume                     |
+| NT_EX_AUTO   |  NT - External - External Auto Volume                     |
+| TOTAL_EX_AUTO|  Total - External - External Auto Volume                  |
+| AM_EX_TRK    |  AM - External - External Truck Volume                    |
+| MD_EX_TRK    |  MD - External - External Truck Volume                    |
+| PM_EX_TRK    |  PM - External - External Truck Volume                    |
+| NT_EX_TRK    |  NT - External - External Truck Volume                    |
+| TOTAL_EX_TRK |  Total - External - External Truck Volume                 |
 | AM_CONGSPEE  |  AM - Congested Speeds                                    |
 | MD_CONGSPEE  |  MD - Congested Speeds                                    |
 | PM_CONGSPEE  |  PM - Congested Speeds                                    |
@@ -51,11 +56,11 @@ The following are the final output fields retained in the highway assignment fil
 | MD_TIME      |  MD - Congested Travel Time                               |
 | PM_TIME      |  PM - Congested Travel Time                               |
 | NT_TIME      |  NT - Congested Travel Time                               |
-| AM_VDT       |  AM - Vehicle Miles of Travel (VMT)                       |
-| MD_VDT       |  MD - Vehicle Miles of Travel (VMT)                       |
-| PM_VDT       |  PM - Vehicle Miles of Travel (VMT)                       |
-| NT_VDT       |  NT - Vehicle Miles of Travel (VMT)                       |
-| TOTAL_VDT    |  Total - Vehicle Miles of Travel (VMT)                    |
+| AM_VMT       |  AM - Vehicle Miles of Travel (VMT)                       |
+| MD_VMT       |  MD - Vehicle Miles of Travel (VMT)                       |
+| PM_VMT       |  PM - Vehicle Miles of Travel (VMT)                       |
+| NT_VMT       |  NT - Vehicle Miles of Travel (VMT)                       |
+| TOTAL_VMT    |  Total - Vehicle Miles of Travel (VMT)                    |
 | AM_VHT       |  AM - Vehicle Hours of Travel (VHT)                       |
 | MD_VHT       |  MD - Vehicle Hours of Travel (VHT)                       |
 | PM_VHT       |  PM - Vehicle Hours of Travel (VHT)                       |
