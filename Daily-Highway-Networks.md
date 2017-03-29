@@ -80,7 +80,8 @@ The following are the final output fields retained in the highway assignment fil
 | SL_SR        |  Select Link - Share Ride Volume                          |
 | SL_IEEI      |  Select Link - Internal External / External Internal Volume|
 | SL_CV        |  Select Link - Commercial Vehicle Volume                  |
-| SL_EE        |  Select Link - External External Volume                   |
+| SL_EE_AUTO        |  Select Link - External External Auto Volume         |
+| SL_EE_TRK        |  Select Link - External External Truck Volume         |
 | SL_TOT       |  Select Link - Total Volume                               |
 | SPEED_PK_CN  |  Peak Congested Speed                                     |
 | TIME_PK_CNG  |  Peak Congested Travel Time                               |
