@@ -11,4 +11,5 @@ Network change is controlled by catalogkeys. To change networks, simply edit:
 
 Below is an example of getting a 2040 Build network.
 
-![WinFred 2040 build network](images/2040b.png)
+[[https://raw.githubusercontent.com/wiki/pbsag/winfred/images/2040b.PNG]]
+
