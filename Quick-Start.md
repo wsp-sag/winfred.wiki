@@ -9,6 +9,9 @@ In this section you will download the source files for the model and set up your
 
   2. Download the `Source Code (zip)` for the *Latest release* of the model.
   3. Extract the downloaded zip file (`winfred-$(version).zip`) to where you will run the model. A common location is `C:\projects`. If using the Windows extract utility, right-click on the zip file and extract to `C:\projects`, as shown below.
+  
+*Please be sure to extract to a local drive, rather than a "Read-Only" folder, which leads to model run failure.*
+
 
   ![Extract zip](images/extract_zip.png)
 

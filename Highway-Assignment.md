@@ -58,15 +58,15 @@ Where:
   - `C` link capacity
   - `a`, `b` calibration parameters
 
-The values of alpha and beta vary by facility type, and are shown in the table below.
+The values of alpha and beta vary by facility type group, and are shown in the table below.
 
-| Facility Type  | Alpha | Beta |
-|----------------|-------|------|
-| Freeway        | 0.65  | 4.5  |
-| Major Arterial | 0.65  | 4    |
-| Minor Arterial | 0.83  | 2.8  |
-| Collector      | 0.2   | 4    |
-| Local          | 0.6   | 5.5  |
+| Facility Type Number | Facility Type  | Alpha | Beta |
+|----------------------|----------------|-------|------|
+| 1 | Freeway        | 0.65  | 4.5  |
+| 2 | Major Arterial | 0.65  | 4    |
+| 3 | Minor Arterial | 0.83  | 2.8  |
+| 4 | Collector      | 0.2   | 4    |
+| 5 | Local          | 0.6   | 5.5  |
 
 
 

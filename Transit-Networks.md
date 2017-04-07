@@ -22,6 +22,10 @@ LINE NAME="Northside-Westminster NB", ONEWAY=T, HEADWAY[1]=80, HEADWAY[2]=210,
      ...
 ```  
 
+
+Zonal walk percent and parking cost parameters are stored in `TrnWalkPercent.dbf` in each scenario. It captures the coverage of transit stops within each zone, which directly relates to transit mode.
+
+
 ### Coding Scenarios
 Documentation on editing transit line layers is available in the Cube application help. To edit a transit network for a new scenario:
 
