@@ -12,6 +12,8 @@ The existing plus committed projects, as well as the 2040 long-range plan projec
 | Route 277 (Fairfax Pike)                           | Winden Route 277 to 4 lanes total                                                          |
 | Route 37 Exit 310                                  | Lane configurations change                                                                 |
 | Tevis St. - Airport Rd.                            | E Tevis St. extension, 4 lanes total                                                       |
+| Tevis St. - Airport Rd.                            | Connector to E Tevis St. extension                                                         |
+| Snowden Bridge Rd.                                 | Extend to Milburn Rd., 4 lanes total                                                       |              
 | *2040 Long-range Plan projects*                    |                                                                                            |
 | Route 37 eastern bypass                            | Construck limited access divided highway with 4 lanes total and speed limit of 65 mph      |  
 | Stephens city bypass                               | Construck limited access divided highway with 4 lanes total and speed limit of 65 mph      |   

@@ -13,3 +13,6 @@ Below is an example of getting a 2040 Build network.
 
 [[https://raw.githubusercontent.com/wiki/pbsag/winfred/images/2040b.PNG]]
 
+
+Note that
+*Any edits made in the CUBE Network Window (Viper) to a CUBE network will not be carried over to the Geodatabaseand/or ArcGIS.*
