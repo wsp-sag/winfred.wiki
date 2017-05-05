@@ -22,7 +22,7 @@
 ### Coding scenarios
 The total volume of external trips is determined by two numbers in the
 `EXTERNALTRIPS.DBF` input table. The `EXTTOTAL` field is the count supplied by
-VDOT. The `PCT_TTRUCK` field is the truck percentage at external stations supplied by VDOT.
+VDOT. The `PCT_TRUCK` field is the truck percentage at external stations supplied by VDOT.
 
 To change the balance between EE and IEEI trips using an external station,
 adjust the ratio between these fields.
