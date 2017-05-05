@@ -35,4 +35,4 @@ The report templates are saved as `Report\WinFred_TransitAssignment_OP.rep` and 
 
 **Socioeconomic Data Reports**
 
-The report template is saved as `Report\WinFred_SE.rep`. Total population, households and employment are reported. Note that the ratio of VMT/POP can be calculated using WinFred_SE.rep and WinFred_HighwayAssignment.rep.
+The report template is saved as `Report\WinFred_SE.rep`. Total population, households and employment are reported. Note that the ratio of VMT/POP can be calculated using `WinFred_SE.rep` and `WinFred_HighwayAssignment.rep`.
