@@ -11,8 +11,8 @@ variables are shown in the table below.
 |HH       |      39889|Households                          |
 |WORK     |      52973|Workers                             |
 |VEH      |      79832|Vehicles                            |
-|EMP      |      55796|Employment                          |
-|EMP_NOSG |      50255|Employment minus Special Generators |
+|EMP      |      55504|Employment                          |
+|EMP_NOSG |      49963|Employment minus Special Generators |
 |SCHOOL   |      17301|K-12 Students                       |
 |IND      |      14671|Industrial employment               |
 |RET      |       7097|Retail employment                   |
